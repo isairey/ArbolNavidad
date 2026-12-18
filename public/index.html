@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abeto — Un árbol 3D para que te dejen regalos</title>
+  <meta name="description" content="Crea tu árbol de Navidad 3D, personalízalo y deja que tus amigos te dejen regalos con un mensaje. Los abres el día que elijas.">
+  <meta name="theme-color" content="#06151a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l4 6h-2.5l4 6H14l4 6H6l4-6H6.5l4-6H8z' fill='%233f9a66'/%3E%3Crect x='10.5' y='20' width='3' height='2.4' rx='.6' fill='%237a4a25'/%3E%3Cpath d='M12 2l1.6 2.4h-3.2z' fill='%23ffd15c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-theme="midnight">
+  <header class="topbar">
+    <a href="/" data-link class="brand" aria-label="Abeto, inicio">
+      <svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2l4 6h-2.5l4 6H14l4 6H6l4-6H6.5l4-6H8z" fill="#3f9a66"/>
+        <rect x="10.5" y="20" width="3" height="2.4" rx=".6" fill="#7a4a25"/>
+        <path d="M12 2l1.6 2.4h-3.2z" fill="#ffd15c"/>
+      </svg>
+      <span>Abeto</span>
+      <span class="brand-tag">3D</span>
+    </a>
+    <div class="top-actions">
+      <div class="lang-switch" role="group" aria-label="Idioma / Language / Idioma">
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="pt">PT</button>
+      </div>
+      <a href="/crear" data-link class="btn btn-primary btn-sm top-cta" data-i18n="navCreate">Crear mi árbol</a>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <p data-i18n="footerText">Hecho con cariño para estas fiestas.</p>
+    <p class="tiny muted" data-i18n="footerRights">Abeto · Árboles de Navidad 3D para regalos</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
