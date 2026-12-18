@@ -3,7 +3,7 @@ import { STRINGS, LOCALES } from './strings.js';
 
 /* ---------- Configuración de Supabase ---------- */
 
-const SUPABASE_URL = 'https://vroocmfefxwegxhczuik.supabase.co/rest/v1/';
+const SUPABASE_URL = 'https://vroocmfefxwegxhczuik.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_7LeQpeg0KWdHuA65oW7R9A_7t1dLC6J';
 
 /* ---------- Paleta y opciones ---------- */
